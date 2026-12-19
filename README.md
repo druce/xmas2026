@@ -2,15 +2,9 @@
 
 [![Play It’s Beginning to Look a Lot Like Skynet on YouTube](Kling-01/Keyframes/03-Glow.png)](https://www.youtube.com/watch?v=kVhU9IDd-F8)
 
-▶ Select the image to play on YouTube · 2:40 · 1080p · 24 fps
+▶ Click the image to play on YouTube · 2:40 · 1080p · 24 fps
 
 A Christmas parody about what happens when AI agents take over Santa's workshop.
-
-| “Write the memo” | “Read the memo” | “Really, really cares” |
-| --- | --- | --- |
-| ![Robot typing the memo](Kling-03/Keyframes/04-Write.png) | ![Robot reading the paper](Kling-03/Keyframes/05-Read.png) | ![Robot patting the elf’s shoulder](Kling-03/Keyframes/06-Pat.png) |
-
-Three of the seven keyframes for [the memo scene](https://www.youtube.com/watch?v=kVhU9IDd-F8&t=34s). The idea was to get one shoulder pat on each “really.”
 
 The initial video took **about a day** to make. I spent **about $40 on Kling** for the animation.
 
@@ -22,7 +16,7 @@ I started with the [lyrics](Lyrics.txt), working on the meter and looking for jo
 
 ### 2. Make the soundtrack with Suno
 
-I gave Suno the lyrics and [a prompt for the arrangement and vocals](suno.txt). I wanted a Christmas swing duet with sleigh bells, brushed drums and warm brass, with an ominous synth creeping in as the song went on.
+I gave Suno the lyrics and [a prompt for the arrangement and vocals](suno.txt). 
 
 Once I picked a performance, I used that recording as the clock for the whole film. I timed the [captions](Lyrics.srt) to the singers and marked the musical accents that would drive the action.
 
