@@ -1,0 +1,43 @@
+SHOT 06    /    OFF THE PAYROLL    /    VERSE 4
+
+Play Timing-guide/006-job-loss.mp4 with sound. The camera holds on the robot for nearly seven seconds. The boxes stay steady during the reveal. Listen for the pause after “free,” then the group vocal on “the job.”
+
+Use Kling 4.0 in Keyframes mode. Select 14 seconds, 16:9, 1080p SDR. Turn off Multi-Shot and generated audio. Load only the five files listed below from Keyframes. Skip 04-new.png and 05-new.png if present. Paste just Prompt.txt. Save the new take as K06-retake.mp4 to keep K06.mp4 intact.
+
+PLACEMENT    /    SECONDS FROM THE START OF THE TAKE
+
+01-Robot.png       0.00    Hold on the smiling replacement at Santa’s desk.
+02-Hold.png        6.92    Same framing through “Agents doing more.”
+03-Santa.png       9.54    Santa and his box in view on “Is them doing for free.”
+04-Wide.png       11.21    All four visible. Elf, Santa and reindeer look stunned, heads up.
+05-Job.png          End    Heads bow together on “the job.” Hold the dejected pose.
+
+If you can place frames on the timeline, use the times above and add Timing-guide/Heads-down.png at 11.71 s between 04 and 05. This gives the bow ten frames, followed by a still hold. If you can only order images, use the five listed files alone. Keep the timing movie out of the inputs.
+
+SPARES    /    ONLY IF A BEAT DRIFTS
+
+01 and 02 intentionally share the same crop. If 02 is rejected, replace it with Timing-guide/First-reveal.png at 8.33 s. Keep the hold through 6.94 s in the prompt.
+If the elf enters too late, add Timing-guide/Elf-enters.png at 10.25 s between 03 and 04.
+If the bowed poses are too similar, skip Heads-down.png and retain 05 as the end frame.
+
+WHAT TO CHECK
+
+The robot’s red mittens rest on the keyboard without typing. The reindeer is already partly visible in the opening. The moving camera reveals the same animal. Santa and the elf stand squarely with both boots flat. All four hooves stay planted. Watch the boot soles and the edges of the boxes for unwanted movement. Keep the desk in view at right. The robot continues to smile as the other three bow together.
+
+EDIT    /    24 FPS    /    ZERO-BASED FRAMES
+
+The lyric boundaries are 89.988 and 104.050 s. The edit runs from 90.000 to 104.041667 s, project frames 2160–2496 inclusive. Shot 07.1 starts at 2497. Keep 337 frames. Count the downloaded frames first. If a 14 s take has 336 frames at 24 fps, repeat the last held frame once. If it has 337, use all 337. Keep the master song continuous.
+
+Local frame    Local time     Master time     Target
+  0              0.000 s        90.000 s      Robot at Santa’s desk
+ 93              3.875 s        93.875 s      “Agents doing more” / hold
+166              6.917 s        96.917 s      Last tight keyframe
+167              6.958 s        96.958 s      “And the scariest” / start pullback
+229              9.542 s        99.542 s      “Is them doing for free” / Santa visible
+246             10.250 s       100.250 s      Elf comes into view
+269             11.208 s       101.208 s      Wide, immediately before the reaction
+271             11.292 s       101.292 s      “The job” / three heads drop
+281             11.708 s       101.708 s      All three settled
+336             14.000 s       104.000 s      Last held frame before the drum cut
+
+The guide uses a single pose change at the vocal cue. The prompt allows about ten frames to animate the bow. Align the start of that movement to the vocal.

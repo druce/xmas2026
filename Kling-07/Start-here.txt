@@ -1,0 +1,35 @@
+SHOT 07    /    THE TAP LESSON AND THE KICK LINE
+
+Play Kling-07-Preview.mp4 with sound. The brass accent at 6.83 seconds is a hard cut. The robots are short in the lesson and already tall in the kick line. Make two separate generations so they never have to change shape on camera.
+
+Choose Kling 4.0, Keyframes, landscape 16:9, 1080p SDR. Turn off Multi-Shot and generated audio. Begin each take with empty inputs. Use only that part’s Keyframes folder and its Prompt.txt. The movies are listening guides. The PNGs in Timing-guide are optional.
+
+07.1    /    TAP LESSON    /    7 SECONDS    /    SAVE AS K07.1.mp4
+
+01-Ready.png        0.00    Elf crouched, hands on hips
+02-Heel.png         0.42    Heel forward, toe up
+03-Reset.png        1.75    Feet back together
+04-Tap.png          3.92    Another extension
+05-Last-reset.png   6.04    Last crouch
+06-Finish.png        End    Land at 6.46 s and hold
+
+The elf taps with the shoe on screen right. All three robot pairs of boots stay down. The eight accents in the guide land at 0.42, 1.29, 2.17, 3.00, 3.88, 4.75, 5.58 and 6.46 seconds.  Use Watch.png at 2.625 s, Raised-hoof.png at 4.33 s or Last-tap.png at 6.46 s only if a beat drifts.
+
+07.2    /    KICK LINE    /    6 SECONDS    /    SAVE AS K07.2.mp4
+
+01-Ready.png        0.00    Tall robots linked, all boots down
+02-Robots.png       0.17    Three robots kick alone
+03-Recoil.png       0.38    Boots return, elf recoils once and freezes
+04-Join.png         0.58    Reindeer joins kick two
+05-Reset.png        2.54    Dancers reset, elf still frozen
+06-Finale.png        End    Hold the last kick from 4.50 s through the cut
+
+If you can set times, use the local seconds above. If the first beats are too close for the timeline, keep 01, 03, 04, 05 and 06 and let the prompt describe the first kick. If only ordered images are available, use all six and check that the elf reacts just once. The key poses are more important than an exact count from Kling. A clean full kick and return can be repeated in the edit. Keep the elf and the coin jar visible.
+
+Optional frames for 07.2 are First-reset.png at 0.79 s, Mid-kick.png at 2.75 s, Before-finale.png at 4.29 s and Hold.png at 4.50 s. Skip any near-duplicate the interface rejects.
+
+EDIT    /    24 FPS    /    ZERO-BASED FRAMES
+
+The lesson runs from project frame 2497 through 2660 inclusive, 164 frames. The kick line runs from 2661 through 2789 inclusive, 129 frames. The ice begins at frame 2790. Trim surplus frames from the last held poses after aligning the action to the continuous song.
+
+The brass cut is at 110.875 s on the frame grid. Kick one is four frames later. The elf reacts five frames after that kick. The reindeer joins on the second kick. Hold the eleventh kick for the last 21 frames. Kick-timing.csv gives the source song accents and exact frame placements. All times in the prompts are relative to each generation.

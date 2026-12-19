@@ -1,0 +1,48 @@
+SHOT 08    /    THE ICE SEQUENCE
+
+Start with 08.3-Back-on-the-ice. The first two shots are already covered by K08.1-08.2.mp4. Play Kling-08-Full-Preview.mp4 with sound to see that take cut to the new timing guide for 08.3. The last 3.33 seconds show the planned animation.
+
+08.3    /    BACK ON THE ICE    /    4 SECONDS
+
+Kling 4.0, Keyframes, 16:9, 1080p SDR. Turn off Multi-Shot and generated audio. Start with empty inputs. Load the five PNGs in 08.3-Back-on-the-ice/Keyframes in order and paste only that folder’s Prompt.txt. Save as K08.3-soar.mp4 so the first take stays intact.
+
+Seconds from the start of the new take, if the timeline accepts them
+
+01-Glide.png       0.00    Both bears already beaming, paws joined
+02-Takeoff.png     1.08    Push off together after a brief dip
+03-Jump.png        1.42    Soaring high, broad smiles, open arms
+04-Landing.png     1.75    Land together on the musical accent
+05-Wide.png         End    Coast into the final pose by 3.30 and hold
+
+Use the five new images as a set. If the middle images are too close for the timeline, use 01, 03 and 05. Keep 03 in every attempt. The bears should sweep forward through a single high arc with space below both blades. Keep them smiling through the landing. Their paws stay joined, the cable ends stay apart and the whole factory stays dark.
+
+Timing-guide/008-03.mp4 shows the 80-frame edit with music. It is a guide to framing and timing. Let Kling animate the knee bend, expressions, scarf and bell. Optional poses are Approach.png at 0.79 s, Rise.png at 1.25 s, Descent.png at 1.58 s, Glide-out.png at 2.08 s and Full-rink.png at 2.63 s. If the jump looks too low, use Rise and Descent around 03 in place of 02 and 04.
+
+EDIT    /    24 FPS    /    FRAME NUMBERS START AT ZERO
+
+08.1   2790–2872    83 frames    Skating starts at 116.250 s
+08.2   2873–2956    84 frames    Hard cut to plug at 119.708 s
+08.3   2957–3036    80 frames    Hard cut back to wide at 123.208 s
+09.1   3037                      Cut to snowy lane at 126.542 s
+
+The jump spans 16 frames (0.67 s), five more than in the first take. Align these moments in the edit.
+
+Beat         Local frame     Master frame     Master seconds
+Takeoff           26             2983            124.292
+Crest             34             2991            124.625
+Landing           42             2999            124.958
+
+Keep 80 frames. Trim surplus from the end of the hold, preserving the musical timing of the jump. A 96-frame take has 16 spare frames. Keep the continuous master mix, including the earlier plug pop.
+
+08.1 + 08.2    /    OPTIONAL RETAKE ONLY    /    7 SECONDS
+
+Use a fresh generation with the six PNGs and Prompt.txt from 08.1-08.2-Glide-and-plug. The prompt calls for one hard cut. Save separately as K08.1-08.2-retake.mp4. Keep the previous take.
+
+01-Glide.png        0.00   Establish the lit factory
+02-Approach.png     3.13   Push toward the cable
+03-Grip.png         3.46   Cut directly to the cub
+04-Strain.png       4.25   Hold the effort that starts at 3.96
+05-Pop.png          4.71   Spark and separation
+06-Smile.png         End   The smile starts at 5.71
+
+Allow 167 frames in the edit. Align the first flash to local frame 113, master frame 2903. The timing guide uses the existing take after retiming. The source frame map for that take is specific to the original download.

@@ -1,0 +1,28 @@
+SHOT 02    /    REPORTING FOR DUTY    /    VERSE 1
+
+1. Play Timing-guide/002-robot-salute.mp4 with sound to hear the beats.
+2. At https://kling.ai/ choose Kling 4.0 and Keyframes. Use one continuous 21-second shot, landscape 16:9, 1080p SDR. Turn off multi-shot and generated audio if available.
+3. Upload the seven PNGs in Keyframes in numeric order. Use 01 as the first frame and 07 as the last. Keep the timing movie out of the upload.
+4. Paste all of Prompt.txt as one prompt. Review the full take and save the best original download as K02.mp4.
+
+KEYFRAMES    /    SECONDS FROM THE START OF THIS SHOT
+
+01-Wide.png        0.00    All four faces, right arm down
+02-Fans.png        4.00    Fans start on “GPUs aglow”
+03-Salute.png      6.96    Glove at brow on “You’re the boss!”
+04-Key.png        11.21    Glint halfway through the move to the key
+05-Reach.png      13.83    Hands stop short on “Now you run”
+06-Hesitate.png   17.13    Same pose to sustain the comic pause
+07-Finish.png     20.83    Salute restored, hold through the flourish
+
+Use these times if the interface offers placement. Otherwise use the order above. The key starts turning on “Wait” at 10.17 s, before the glint. The elf backs off and the salute returns by 18.34 s.
+
+If the robot salutes too early, insert Timing-guide/Before-salute.png between 02 and 03 at about 6.54 s. If Kling rejects the two similar poses, omit 06 and keep the pause in the prompt.
+
+CHOOSING A TAKE
+
+Watch the key closely. One key stays with the robot and the elf never touches it. Pick clean hands and a clear pause over exact timing. Extra footage after a clean ending can be trimmed. Reject a cutaway that interrupts the action.
+
+EDIT    /    24 FPS    /    FRAME NUMBERS START AT ZERO
+
+Use the continuous master song. Shot 02 occupies project frames 327–827 inclusive. Shot 03 begins at frame 828. The reference movie runs 501 frames, or 20.875 s. Conform the generated take to 24 fps and align the fan start, salute, key twist and reach to local frames 96, 167, 244 and 332. Preserve the last hold through the cut. A true 21-second take has three spare frames at 24 fps.

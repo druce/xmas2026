@@ -1,0 +1,35 @@
+SHOT 03    /    THE MEMO    /    VERSE 2
+
+1. Play Timing-guide/003-memos.mp4 with sound to hear the phrasing and see the camera path. The new prompt times one shoulder pat to each “really” in the vocal.
+2. At https://kling.ai/ choose Kling 4.0, Keyframes, 15 seconds, landscape 16:9, 1080p SDR. Use one continuous shot. Disable multi-shot and generated audio if available.
+3. Load the seven PNGs from Keyframes in order, 01 first and 07 last. Paste Prompt.txt by itself. Leave the timing movie and spare PNGs out of this first run.
+4. Save the best full-quality take as K03.mp4. Check that one strip of paper connects the two bots, the camera follows it without a cut, and the third bot pats the elf twice.
+
+KEYFRAMES    /    SECONDS FROM THE FIRST FRAME
+
+01-Wide.png         0.00    All three bots, elf and reindeer
+02-Desk.png         3.75    Ease toward the two memo bots
+03-Two-bots.png     6.92    Both ends of the paper in view
+04-Write.png        7.85    Typewriter burst on “write”
+05-Read.png         9.75    One scan on “read”
+06-Pat.png         12.30    Second “really” and the elf’s sideways glance
+07-Blueprint.png   End      Reach this pose at 13.0 s and hold
+
+The times are targets. If the camera rushes right, try the two spare frames in Timing-guide. Insert Writer-hold.png after 04 at 8.83 s and Reader-hold.png after 05 at 10.58 s to prolong those close-ups.
+
+EDIT    /    24 FPS    /    ZERO-BASED FRAMES
+
+Use the uninterrupted audio-final.m4a master. The current edit starts this shot at 34.500 s, project frame 828. Keep 343 frames through 1170 inclusive. Shot 04 begins at 1171. A 15-second take at 24 fps has 17 spare frames. Trim the final hold after aligning the action.
+
+Local frame    Master time      Action target
+166            41.424 s         Push to the typewriter
+188            42.350 s         Keys strike on “write”
+212            43.345 s         Pan along the paper
+234            44.250 s         Reader scans on “read”
+254            45.095 s         Slide toward the elf
+286            46.400 s         First pat on “really”
+295            46.800 s         Second pat on “really”
+305            47.200 s         Elf looks down on “cares”
+312            47.500 s         Hold the final composition
+
+The last three vocal accents are listening estimates. Judge the contacts against the song when the generated take is available.

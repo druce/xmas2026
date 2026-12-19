@@ -1,0 +1,39 @@
+SHOT 05    /    RUNNING OUT OF SNOW    /    VERSE 3
+
+1. Play Timing-guide/005-bears.mp4 with sound. The pullback starts slowly so the bears appear during “And polar bears.” Watch the change of gaze on “snow.”
+2. Select Kling 4.0, Keyframes, 21 seconds, landscape 16:9, 1080p SDR. Use a single shot. Turn off Multi-Shot and generated audio if available.
+3. Use the six numbered PNGs in order. If you can set times, add Timing-guide/Gigawatts.png at 10.17 s between 02 and 03 to keep the bears off screen. If you can only order images, use the six numbered files alone. Paste just the contents of Prompt.txt.
+4. Save the full-quality take as K05-retake.mp4 so the original stays intact. Check that the camera reveals both bears already sitting, the cub looks up at its mother before they bow together, and the ice stays still. The building should keep smiling through the last beat.
+
+KEYFRAMES    /    SECONDS FROM THE START OF THE TAKE
+
+01-Servers.png      0.00    Open on the red lights and twin fans.
+02-Racks.png        8.50    The first strip of reflected light enters below.
+Gigawatts.png      10.17    Extra timing anchor for the pulse across the racks.
+03-Shore.png       13.00    Last view without bears. Keep the upper right fixed.
+04-Bears.png       15.13    Both faces are visible on “polar bears.”
+05-Look-up.png     17.38    Mother watches the plant. Cub watches mother.
+06-Snow.png          End    Reach the bowed pose by 17.9 s and hold through the end.
+
+SPARES    /    ONLY IF NEEDED
+
+If the heads drop too late, add Timing-guide/Heads-down.png at 18.04 s between 05 and 06. The end pose is intentionally very similar. If Kling rejects the near-duplicate, keep 06 as the end frame and omit the spare.
+
+EDIT    /    24 FPS    /    ZERO-BASED FRAMES
+
+The lyric boundaries are 69.132 and 89.988 s. The frame-aligned cut runs from 69.125 to 90.000 s, project frames 1659 through 2159 inclusive. Shot 06 starts at 2160. Keep 501 frames (20.875 s). A 21 s take at 24 fps has three spare frames. Align the look down before trimming the tail. Keep the master song continuous.
+
+Local frame    Local time     Master time     Target
+  0              0.000 s        69.125 s      Data center on the opening line
+ 95              3.958 s        73.083 s      “Everywhere you go”
+158              6.583 s        75.708 s      “Bots can code”
+244             10.167 s        79.292 s      “Burning gigawatts” / lights brighten
+312             13.000 s        82.125 s      Bears still out of view
+334             13.917 s        83.042 s      “And polar bears” / reveal underway
+363             15.125 s        84.250 s      Both faces clear
+417             17.375 s        86.500 s      Hold the upward looks
+422             17.583 s        86.708 s      “Snow” / both heads drop
+429             17.875 s        87.000 s      Full wide / camera stops
+500             20.833 s        89.958 s      Last frame before the workshop
+
+Use the guide for the vocal cues. Check that the cub first enters at about 13.92 s and that the factory keeps moving naturally as the view widens. It switches directly between the two bear poses on “snow.” The prompt gives Kling a few frames to animate that gesture. All times are editing targets.

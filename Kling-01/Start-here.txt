@@ -1,0 +1,35 @@
+SHOT 01    /    THE WORKSHOP    /    ONE 14-SECOND TAKE
+
+Open Kling 4.0 Image to Video
+https://fal.ai/models/kling/v4/image-to-video
+
+Choose 14 seconds, 1080p SDR, landscape 16:9. Use a single prompt.
+Load the four PNGs from Keyframes in this order. Paste all of Prompt.txt.
+
+First       01-Workshop.png     Wide, parcel closed
+Middle 1    02-Ready.png        Both hands on the lid just before the lift
+Middle 2    03-Glow.png         The elf holds the lid up in the golden light
+Last        04-Finish.png       The camera settles, tree above Santa
+
+If you only have first and last slots, use 01 and 04 with the same prompt.
+Keep the shot fully lit. The opening fade, title and original music go on in the edit.
+
+Timing-guide contains a clean reference movie with the original music. Play it to check pacing. Leave it out of the image upload. The two extra PNGs show the lift in detail. If the lid warps, try inserting Lid-ajar.png and Lid-open.png in that order between 02 and 03. The middle slots specify order only. A slight timing miss is easy to fix in the edit.
+
+Pick the take with the best hand contact and a clean hinge. Check that the carton stays put, Santa never turns, the elf keeps the lid open and nothing emerges. Save the source take at full quality as K01.mp4.
+
+EDITOR'S NOTES    /    ORIGINAL 24 FPS TIMELINE
+
+Frame 0       Wide, fully lit source. Fade picture up from black over 0.80 s.
+Frame 99      Last reference before the lift, 4.125 s.
+Frame 101     First glimpse of light, 4.208 s.
+Frame 108     Lid ajar, 4.500 s.
+Frame 116     Lid reaches its open position, 4.833 s.
+Frame 119     Extra open pose reference, 4.958 s.
+Frame 220     First tree-star glint peaks around 9.17 s.
+Frame 222     Open hold, 9.250 s.
+Frame 296     Second, slightly brighter glint peaks around 12.33 s.
+Frame 326     Last visible frame, 13.583 s. The camera shows 90% of the original width.
+Frame 327     Cut to the reverse angle at 13.625 s, nearest frame to the 13.613 s cue.
+
+Retain 327 frames total. Preserve the two glints at their source times, including the rise and fade of each. Trim spare time from the final hold if possible. Restore the existing title over the picture, fading in from 0.300 to 0.950 s and out from 12.400 to 13.100 s. Use the original continuous music track and discard generated audio. The reference frames already include the camera move.

@@ -1,0 +1,72 @@
+SHOT 09    /    THE FINAL VERSE
+
+Generate each take separately. Start with empty inputs. Use Kling 4.0, 16:9 landscape, 1080p SDR, Keyframes, Multi-Shot off and generated audio off. Use a fresh folder when unpacking the ZIP. The 09.2 files have been renumbered.
+
+Take    Folder                  PNGs   Duration    Suggested save name
+09.1    09.1-Window               7       17 s      K09.1-retake.mp4
+09.2    09.2-Discarded-smile      6        4 s      K09.2-retake.mp4
+09.3    09.3-Workshop             5        8 s      K09.3-retake.mp4
+
+Upload only the PNGs from that take’s Keyframes folder, in ascending filename order. Paste the entire Prompt.txt from the same take. The prompts name the frames in order. Times are local to each take. Where timing controls are available, set the last frame at the end and reach its pose early enough to hold it through the trim.
+
+Play Kling-09-Preview.mp4 with sound to check both hard cuts, the mask lowering, the ruby eyes and the holiday card. This is a timing preview. In 09.2 the first half-second shows the lowering frame by frame, then still poses mark the pullback. Each Timing-guide video runs to its actual cut. Keep the extra stills and videos out of the upload.
+
+09.1    /    WINDOW    /    17 SECONDS
+
+01-Lane.png         0.00    Elf, Santa and reindeer walk away, Santa centered
+02-Shelf.png        6.83    Hold the lane through “Our jobs are on the shelf”
+03-Window.png       8.63    Frosted frame and the edge of the workbench
+04-Workbench.png   10.42    Full bench on “But the trick”
+05-Mitten.png      12.63    Screen-left mitten still holds the screwdriver
+06-Grip.png        13.63    Both mittens grip the smile on “It’s beginning”
+07-Smile.png         End    Settle by 16.35 s. Keep the smile on to the last frame.
+
+Start the pullback at 6.89 s on “Every day.” The screwdriver leaves the frame between 05 and 06. Keep the smile attached. If the mask comes off early, trim to the last good smile and hold it. Halfway.png at 3.54 s, Pan.png at 11.67 s and Push.png at 15.29 s are timing references.
+
+09.2    /    DISCARDED SMILE    /    4 SECONDS
+
+01-Eyes.png         0.00    Red eyes visible. Screen-left mitten grips the top rim.
+02-Lower.png        0.21    Lower the upright mask down and left across the chest.
+03-Hold.png         0.46    The mitten still holds the rim. Reindeer still curious.
+04-Alarm.png        1.00    Both front hooves up, ears back, mouth open. Hold.
+05-Faceplate.png    2.58    One mask resting on the bench, walkers in the distance
+06-Wide.png          End    Reach the wide by 3.15 s and hold.
+
+Keep 07-Smile.png in 09.1. Cut directly from the smile to the exposed skull on “to rewrite.” In 09.2-Discarded-smile/Jump-cut-test.mp4 this happens at 1.50 s. Check that the hat, lamp and window stay aligned across the cut. Keep the mask in the mitten until the bench supports it.
+
+At 24 fps place 02-Lower.png on local frame 5 and 03-Hold.png on frame 11. Keep the camera locked and the reindeer curious through frame 11. Start the recoil and pullback on frame 12. Settle the reaction by frame 24. Recoil.png at 1.75 s is a timing reference.
+
+09.3    /    WORKSHOP    /    8 SECONDS
+
+01-Rear.png         0.00    Cut on “Please” to the back of the skull
+02-Bowed.png        1.50    All rows still looking down
+03-Look-up.png      1.79    All heads already up, ruby-red eyes with soft bright pupils
+04-Rows.png         3.54    Hold the glower. Individual glints stay independent.
+05-Wide.png          End    Reach the wide by 5.17 s and hold through the end.
+
+Snap all heads up together on “all” at local frame 40. Keep the three foreground figures still. Keep the small, luminous pupils centered and steady inside the ruby lenses. Reflections twinkle at random, independently even in each pair. Last-bow.png and First-stare.png show adjacent frames 39 and 40. Full-workshop.png shows the end of the pullback at 5.17 s. Add the dissolve and card in the edit.
+
+EDIT    /    24 FPS    /    ZERO-BASED FRAMES
+
+Take    Master frames   Keep   Seconds   Spare at requested duration
+09.1     3037–3430       394    16.417    14 frames from a 408-frame source
+09.2     3431–3511        81     3.375    15 frames from a 96-frame source
+09.3     3512–3688       177     7.375    15 frames from a 192-frame source
+
+Use the continuous master mix. Check actual downloaded frame counts, align the action first, then trim the extra holds. Reserve the 09.3 tail for the dissolve. Extend the last clean wide as needed under the original holiday card. The preview includes the existing dissolve, final chord and silence. Do not send the holiday card to Kling.
+
+Vocal or edit cue                Song time     Master frame   Local frame
+Final verse                      126.554 s        3037        09.1     0
+Every day                        133.428 s        3202        09.1   165
+But the trick                    136.960 s        3287        09.1   250
+It’s beginning                   140.162 s        3364        09.1   327
+To rewrite                       142.960 s        3431        09.2     0
+Please                           146.313 s        3512        09.3     0
+All                              148.013 s        3552        09.3    40
+Choir releases                   151.500 s        3636        09.3   124
+Dissolve starts                  153.700 s        3689        Card     0
+Card at full brightness          154.580 s        3710        Card    21
+
+FEWER INPUT SLOTS
+
+If limited to six images in 09.1, omit 05-Mitten.png. If limited to five in 09.2, omit 02-Lower.png. For either reduced set, remove just the omitted filename and its separator from the pasted prompt. Keep its time and motion instructions.

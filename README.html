@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>It’s Beginning to Look a Lot Like Skynet</title>
+<style>
+  * {box-sizing:border-box}
+  body {margin:0;background:#fcfaf4;color:#1a302c;font:1.08rem/1.65 system-ui,sans-serif}
+  main {max-width:64rem;margin:auto;padding:clamp(1rem,4vw,3rem) clamp(1rem,3vw,2rem) 4rem}
+  h1,h2,h3 {font-family:Georgia,serif;line-height:1.15;text-wrap:balance}
+  h1 {font-size:clamp(2rem,5vw,3.4rem);margin:0 0 .65em}
+  h2 {font-size:2rem;margin:1.5em 0 .7em;border-top:1px solid #c6cebf;padding-top:.7em}
+  h3 {font-size:1.45rem;margin:1.5em 0 .5em}
+  p,li {max-width:76ch}
+  li {margin-bottom:.7rem}
+  a {color:#902b2b;text-underline-offset:.16em}
+  a:hover {color:#18664d}
+  .movie {background:#102622;overflow:hidden;border-radius:.6rem}
+  iframe {display:block;width:100%;height:auto;aspect-ratio:16/9;min-height:200px;border:0}
+  .movie + p {margin:.6em 0 1.6em;color:#586660;font-size:.92rem;font-variant-numeric:tabular-nums}
+  table {table-layout:fixed;width:100%;border-spacing:.4rem;font-size:clamp(.78rem,2vw,1rem)}
+  th {vertical-align:bottom}
+  img {width:100%;height:auto;display:block;border-radius:.3rem}
+</style>
+</head>
+<body>
+<main>
+<h1>It’s Beginning to Look a Lot Like Skynet</h1>
+<div class="movie">
+  <iframe src="https://www.youtube.com/embed/kVhU9IDd-F8"
+    title="It’s Beginning to Look a Lot Like Skynet"
+    width="960" height="540" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen></iframe>
+</div>
+
+<p>2:40 · 1080p · 24 fps</p>
+<p>A Christmas parody about what happens when Santa gives a robot admin rights. By the second verse, one robot writes the memo, another reads it, and a third has taken over the delicate job of reassuring the elf.</p>
+<table>
+<thead>
+<tr>
+<th>“Write the memo”</th>
+<th>“Read the memo”</th>
+<th>“Really, really cares”</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="Robot typing the memo" src="Kling-03/Keyframes/04-Write.png" /></td>
+<td><img alt="Robot reading the paper" src="Kling-03/Keyframes/05-Read.png" /></td>
+<td><img alt="Robot patting the elf’s shoulder" src="Kling-03/Keyframes/06-Pat.png" /></td>
+</tr>
+</tbody>
+</table>
+<p>Three of the seven keyframes for <a href="https://www.youtube.com/watch?v=kVhU9IDd-F8&amp;t=34s">the memo scene</a>. The idea was to get one shoulder pat on each “really.”</p>
+<p>The initial video took <strong>about a day</strong> to make. I spent <strong>about $40 on Kling</strong> for the animation.</p>
+<h2>How I made it</h2>
+<h3>1. Write the lyrics</h3>
+<p>I started with the <a href="Lyrics.txt">lyrics</a>, working on the meter and looking for jokes that would work on screen. The memo verse practically storyboarded itself. One long strip of paper gave the camera a reason to travel from the writer to the reader.</p>
+<h3>2. Make the soundtrack with Suno</h3>
+<p>I gave Suno the lyrics and <a href="suno.txt">a prompt for the arrangement and vocals</a>. I wanted a Christmas swing duet with sleigh bells, brushed drums and warm brass, with an ominous synth creeping in as the song went on.</p>
+<p>Once I picked a performance, I used that recording as the clock for the whole film. I timed the <a href="Lyrics.srt">captions</a> to the singers and marked the musical accents that would drive the action.</p>
+<h3>3. Create character references</h3>
+<p>I made reference sheets for <a href="References/character-santa.png">Santa</a>, <a href="References/character-elf.png">the elf</a>, <a href="References/character-reindeer.png">the reindeer</a> and <a href="References/character-robot.png">the robot</a>, plus <a href="References/reference-robot.png">a second robot reference</a>. Reusing them helped keep the felt, brass, red mittens and twin cooling fans recognizable as the camera moved through the workshop.</p>
+<h3>4. Plan the shots and draw the keyframes</h3>
+<p>I broke the song into 14 illustrated shots and a holiday card. The <a href="Shot-list-v5.md#shot-index">master shot list</a> pairs each shot with its in and out points, lyric cue, camera move and action. I made a <a href="References/">still for each composition</a> and extra poses where the action needed them.</p>
+<p>The <a href="References/001-workshop-wide.png">opening workshop</a> and <a href="References/009-3.png">final workshop</a> use the same viewpoint. That gave the last joke a chance to register as the camera pulled back.</p>
+<h3>5. Edit a moving slideshow and iterate</h3>
+<p>I used a <a href="edit.py">Python editing script</a> to pan and zoom across the stills, following a <a href="camera_plan.py">camera plan</a>. With the song playing, I could see whether the audience had time to read a gag. In the memo scene I adjusted when the camera reached the typewriter, how long it stayed there and when it started following the paper.</p>
+<p>I then made a <a href="render_animation.py">first animated cut</a> with <a href="animation.py">pose changes, blinking, lighting and other small movements</a>. That gave me a full-length timing reference before I started spending money on Kling.</p>
+<h3>6. Animate each shot in Kling</h3>
+<p>I organized the shots into folders from <a href="Kling-01/">Kling-01</a> through <a href="Kling-09/">Kling-09</a>. Each take had <a href="Kling-03/Keyframes/">numbered keyframes</a> and <a href="Kling-03/Prompt.txt">an animation prompt</a> describing the motion between them. I uploaded the frames in order, pasted the prompt and turned off generated audio. For longer sequences, I split the action into separate takes.</p>
+<p>For example, the <a href="Kling-09/Start-here.txt">final verse</a> has three takes. In <a href="Kling-09/09.2-Discarded-smile/Prompt.txt">09.2</a>, the robot has to lower its smiling faceplate down and slightly left. Keeping the mitten on the rim until the mask rests on the bench made the reveal feel physical. In <a href="Kling-09/09.3-Workshop/Prompt.txt">09.3</a>, the tree star repeats the opening’s two glints while the robots’ eyes twinkle independently.</p>
+<h3>7. Cut the animation to the music</h3>
+<p>Kling’s timing was approximate. I trimmed takes, held poses and changed the speed of individual movements in Python. The <a href="Kling-07/Kick-timing.csv">kick line</a> needed a separate cue for each kick and reset. For the <a href="https://www.youtube.com/watch?v=kVhU9IDd-F8&amp;t=142s">final reveal</a>, I cut to the skull on “to rewrite,” switched to the wide workshop on “Please,” and had the robots look up together on “all.”</p>
+<h3>8. Assemble and check the film</h3>
+<p>I used <a href="post-Kling/film.py">Python and FFmpeg</a> to join the 15 clips, carry one continuous soundtrack across the cuts and add optional captions. The final check compared all 3,840 frames with the synchronized clips, verified the stereo mix and checked all 32 captions against the lyric file.</p>
+<p>The <a href="post-Kling/README.md">post-Kling guide</a> covers the build commands, dependencies and media needed to reproduce the edit. The large audio and video files are stored outside Git.</p>
+<h2>Other ways to make it</h2>
+<ul>
+<li><strong>Automate the review loop.</strong> An orchestrator could pick a shot, generate a few takes and ask a critic to compare them with the keyframes and musical cues. An optimizer could revise the prompt or timing and try again. For the memo scene, the critic could count the pats, check their timing and flag any break in the paper strip. I’d keep the best take so far and stop at a fixed time or spending limit.</li>
+<li><strong>Use Blender and a self-hosted video model.</strong> I could rig the puppets and animate the camera in Blender, then run a model such as Wan or LTX on a rented RunPod GPU. The <a href="https://www.youtube.com/watch?v=kVhU9IDd-F8&amp;t=116s">skating sequence</a> would be a good test of whether the bears’ skates stay on the ice until takeoff.</li>
+<li><strong>Try video models from Google or Meta.</strong> I’d start with the same memo scene and compare how well each model keeps the characters consistent, follows the camera move and lands the joke. The useful cost comparison would be the spend per usable shot, including retries.</li>
+</ul>
+</main>
+</body>
+</html>

@@ -1,0 +1,46 @@
+SHOT 04    /    THE NEXT GENERATION    /    BRIDGE
+
+Play Timing-guide/004-bridge.mp4 with sound. This is the synced K04 edit. Listen for the glint on “bot,” the three arms on “autonomous” and the frown on “plan.” Use the audio for timing. Keep the camera wide through the tap. Start a gentle push at 7.50 s and let it take nearly six seconds. Both men’s faces should still be visible when the pupils copy the teacher.
+
+In Kling 4.0 choose Keyframes, 21 seconds, 16:9, 1080p SDR. Use one continuous shot with Multi-Shot and generated audio off. Start with empty inputs. Paste only Prompt.txt. Save a fresh take as K04-retake.mp4 so the first take stays available.
+
+PLACEMENT    /    SECONDS FROM THE START OF THE TAKE
+
+Use the seven numbered PNGs in Keyframes. If you can place frames at specific times, also insert Timing-guide/Before-tap.png at 6.50 s as shown below. This extra frame keeps the pointer down through the grins. If you can only supply ordered images, use the seven numbered files alone.
+
+01-Wide.png          0.00    Full box and all eight characters
+02-Onlookers.png     5.21    Both men in frame for the exchange
+Before-tap.png       6.50    Extra timing anchor, pointer still level
+03-Pointer.png       6.88    One glint at contact
+04-Copy.png          8.96    All three pupils have one mitten raised
+05-Class.png        13.42    Finish the push just before “And humans”
+06-Elf.png          16.25    Elf still watching the lesson
+07-Plan-Open.png      End    Frown in place by 17.45 s, paper still fully open
+
+Use only the open drawing in the last frame. The fingers stay on the outer edges and the three robot faces stay visible. The elf’s face carries the reaction.
+
+OPTIONAL TIMING ADJUSTMENTS
+
+If the pupils move too soon, insert Timing-guide/Before-copy.png at 8.50 s just before 04. If the frown comes too late, insert Timing-guide/Head-down.png at 17.46 s just before 07. Drop any rejected near-duplicate and retain the numbered action frame that follows it. Keep the timing movie out of the image inputs.
+
+EDIT    /    24 FPS    /    ZERO-BASED FRAMES
+
+The edit runs from 48.791667 to 69.125 s, project frames 1171–1658 inclusive. Keep 488 frames (20⅓ s). Align the action before trimming the 16 spare frames from a 21 s take at 24 fps. Use the continuous master song.
+
+Local frame    Local time     Master time     Target
+  0              0.000 s        48.792 s      “A model” / wide
+103              4.292 s        53.083 s      Elon glances right
+125              5.208 s        54.000 s      Sam meets his eye
+156              6.500 s        55.292 s      Pointer still level
+165              6.875 s        55.667 s      Contact on “bot”
+180              7.500 s        56.292 s      Pointer level again / start gentle push
+204              8.500 s        57.292 s      Arms start together
+209              8.708 s        57.500 s      Mid-lift on “autonomous”
+215              8.958 s        57.750 s      Hold all three mittens up, faces still in frame
+322             13.417 s        62.208 s      Finish push on the class
+323             13.458 s        62.250 s      “And humans” / move to the elf
+390             16.250 s        65.042 s      Elf looks down on “if we’re even”
+419             17.458 s        66.250 s      Frown on “plan”
+487             20.292 s        69.083 s      Last frame before Shot 05
+
+Treat the times as editing targets. The prompt sets the order and approximate timing. Judge the take against the vocal.

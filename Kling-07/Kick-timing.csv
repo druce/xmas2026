@@ -1,0 +1,12 @@
+Kick,Music accent (s),Kick frame in 07.2,Kick time in 07.2 (s),Master frame,Reset frame in 07.2,Direction
+1,111.026,4,0.167,2665,9,Robots only. Elf recoils on local frame 9.
+2,111.460,14,0.583,2675,19,Reindeer joins.
+3,111.892,24,1.000,2685,30,Reset together. Elf stays frozen.
+4,112.328,35,1.458,2696,40,Reset together. Elf stays frozen.
+5,112.760,45,1.875,2706,51,Reset together. Elf stays frozen.
+6,113.208,56,2.333,2717,61,Reset together. Elf stays frozen.
+7,113.632,66,2.750,2727,71,Reset together. Elf stays frozen.
+8,114.072,77,3.208,2738,82,Reset together. Elf stays frozen.
+9,114.500,87,3.625,2748,92,Reset together. Elf stays frozen.
+10,114.936,97,4.042,2758,103,Reset together. Elf stays frozen.
+11,115.372,108,4.500,2769,,Hold through local frame 128.

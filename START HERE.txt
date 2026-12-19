@@ -1,0 +1,85 @@
+IT’S BEGINNING TO LOOK A LOT LIKE SKYNET  /  ELF CUT
+15-shot edit  •  14 December 2026  •  1920 × 1080  •  24 fps
+
+START HERE
+
+Shot-list-v5.md is the source of truth for the edit. Start there for the
+shot order, cuts, lyric cues, camera moves and current reference images.
+Edit the Markdown first. The illustrated sections use the PNGs directly,
+so replacing a still under the same name updates the preview.
+
+output/Skynet-Animated.mp4 is the current render. In verse 2, zoom in on the
+writer at 0:41.424 and start the pan to the reader at 0:43.345.
+Reference.mp4 and Filmstrip.jpg show an earlier cut.
+
+For a new chat in this project, paste the following message.
+
+“Read START HERE.txt and Shot-list-v5.md. Follow Shot-list-v5.md for the order
+and timing of all 15 shots. Use audio-final.m4a as the stereo master.
+Keep the master intact. Show me proposed changes to the shot list or
+stills for review before rendering. Save the next cut separately.”
+
+CURRENT SOURCES
+
+Keep Shot-list-v5.md beside audio-final.m4a and the References folder.
+Use the entire 2:38.160 recording, including the decay after the last
+brass hits. The Listen links use time ranges. If your player opens the
+whole song, use the in and out points in the shot index.
+
+References/ contains 14 illustrated stills and one holiday end card.
+Use the 15 numbered PNGs in the order shown in Shot-list-v5.md.
+
+Times are minutes, seconds and milliseconds from the start of the master.
+Each out point is exclusive. Zoom percentages give the visible image width.
+Use straight cuts, eased pans and zooms, and fades at the head and tail.
+
+MUSIC AND PICTURE
+
+The shot index in Shot-list-v5.md gives the exact in and out points.
+The following numbers refer to shots in that index.
+
+01        Intro          Workshop and title
+02        Verse 1        Salute and admin rights
+03        Verse 2        Write, read, comfort
+04        Bridge         Teacher and robot pupils
+05        Verse 3        Data center and bears
+06        Verse 4        Off the payroll
+07.1–07.2 Instrumental   Tap lesson and kick line
+08.1–08.3 Instrumental   Figure eight, plug, dark rink
+09.1–09.2 Final verse    Snowy lane, workbench, skull
+09.3      Outro          Workshop reprise on “Please don’t kill us all”
+10        End card       Holiday greeting and SkynetAndChill.com
+
+The embedded lyric starts are useful guides. Ignore bracketed directions
+and check releases against the performance. Clear “the job you got paid
+for” on the drum hit at 1:44.050. “All” begins at 2:28.013 and rings until
+about 2:31.500. Leave the instrumental and musical tail free of captions.
+
+CONTINUITY
+
+Keep the handmade puppet look, the green-hatted elf, the felt reindeer
+and the mint robots with twin fans. Cut from the kick line to skating on
+the string run at 1:56.245. The elf freezes after the first kick in 07.2.
+Keep all four blades on the ice in 08.1. In 08.2, the cub strains in
+place until the plug pops and the plant goes dark. In 08.3, keep the
+figure eight intact. The smiling bears soar together from frame 26,
+crest at 34 and land at 42. Use References/008-03/joy.png for the pose.
+Start 09.1 at 2:06.554. Hold on Santa between the elf and reindeer through
+“Our jobs are on the shelf.” Pull back at 2:13.428. Keep the lamp lit as
+the figures recede. Reveal the skull in 09.2 on “to rewrite” at 2:22.960.
+Cut to 09.3 exactly on “Please” at 2:26.313. Pull back through “all”
+to match the opening view from behind the desk with the robot elf on
+the left and the robot reindeer on the right. The rows of robot elves
+look up together on “all” at 2:28.013. Keep them looking up through
+the end-card dissolve, even after the choir releases the note.
+
+RENDERING ANOTHER VERSION
+
+Keep References/<scene>.png as the framing reference. Put generated
+poses, alternate takes, backgrounds and effects in References/<scene>/.
+The clickable shot numbers in Shot-list-v5.md open output/<scene>.mp4.
+Previous renders are preserved in output/old/ when replaced.
+
+Use the commands in Shot-list-v5.md. The animated cut uses the original
+score plus the plug effect, a selectable lyric track and the title and
+greeting in the picture. edit.py on its own is the older stills edit.
